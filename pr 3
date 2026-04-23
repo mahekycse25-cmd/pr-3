@@ -1,0 +1,26 @@
+<html>
+<head>
+<title>Practical 3 </title>
+</head>
+<body bgcolor = "lavander">
+<header>
+<h1 align = "center"> <i> Mahek Yadav </i></h1>
+<h2 align = "center"> <i>CS25090 </i></h2>
+<marquee direction = "Left" scrollfast = "200ms">
+<h3><u> student list</u></h3>
+</marquee>
+</header>
+<o1 type = "roman">
+<li>Mahek</li>
+<li>Chinmayi</li>
+<li>Mansi</li>
+<li>Kanak</li>
+<li>Saptashrer<li>
+</o1>
+<img src="C:\Users\Aman Mohammad\Downloads\Four-Notebooks-PSD-Mockup-01.jpg"height="300"width="300">
+<h4>hyperlink</h4>
+<p>
+click here
+<a href=https://youtube.com/shorts/pyIvVgUnspk?si=dfUV_1iaRK7Rmujw1E2>youtube website </a>
+</p>
+</html>
